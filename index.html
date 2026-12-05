@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest | Sample Event Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        footer {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header">
+        <h1>CodeQuest</h1>
+        <p>A sample coding and innovation event built for web development practice.</p>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About the Event</h2>
+            <p>
+                CodeQuest is scheduled from <strong>Day 1<sup>st</sup> to Day 3<sup>rd</sup></strong>.
+                This sample event is open to <em>every</em> learner.
+                Our motto is <i>विद्या सर्वस्य भूषणम्</i>.
+                <em>This is a practice page and is <strong>not linked to any real event</strong></em>.
+            </p>
+        </section>
+
+        <section id="events">
+            <h2>Events</h2>
+
+            <div class="event-card">
+                <h3 style="color: #dc2626;">CodeSprint</h3>
+                <p>Solve algorithmic coding challenges against the clock in teams of <b>2 members</b>.</p>
+            </div>
+
+            <div class="event-card">
+                <h3>H<sub>2</sub>O Rocket Launch</h3>
+                <p>Design, build, and launch water-powered rockets in teams of <b>3 members</b>.</p>
+            </div>
+
+            <div class="event-card">
+                <h3>Math Mania (a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>)</h3>
+                <p>Test your quantitative and geometry skills in teams of <b>2 members</b>.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <ul class="contact-list">
+                <li><i class="fa-solid fa-envelope"></i> sample@example.com</li>
+                <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+                <li><i class="fa-solid fa-location-dot"></i> Room 101</li>
+            </ul>
+        </section>
+
+        <div class="action-buttons">
+            <button type="button"><i class="fa-solid fa-compass"></i> Explore Events</button>
+            <button type="button"><i class="fa-solid fa-layer-group"></i> View Rounds</button>
+        </div>
+    </main>
+
+    <footer>
+        &copy; CodeQuest &mdash; practice page by ABHISHEK HOLAGUNDI.
+    </footer>
+</body>
+</html>
+<!-- The inline style on the CodeSprint h3 wins because inline styles have higher CSS specificity than the element selector (h3) in style.css. -->
